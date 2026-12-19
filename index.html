@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nika Tchokhonelidze · Senior QA Automation Engineer</title>
+<meta name="description" content="Senior QA Automation Engineer in Tallinn with 10+ years across banking and payments, background screening, ERP and inventory management, virtual desktop infrastructure, enterprise SaaS and mobile apps.">
+<link rel="canonical" href="https://nikatchokho.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nikatchokho.github.io/">
+<meta property="og:title" content="Nika Tchokhonelidze · Senior QA Automation Engineer">
+<meta property="og:description" content="Test automation, manual testing and agentic QA across six domains. Case studies, skills and CV.">
+<meta property="og:image" content="https://nikatchokho.github.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:'Inter';font-weight:400;font-display:swap;src:url(fonts/inter-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-weight:500;font-display:swap;src:url(fonts/inter-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-weight:600;font-display:swap;src:url(fonts/inter-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Source Serif 4';font-weight:600;font-display:swap;src:url(fonts/source-serif-4-latin-600-normal.woff2) format('woff2')}
+:root{--ink:#111111;--red:#c1121f;--red-dark:#9b0e19;--paper:#fafaf9;--muted:#57534e;--body:#44403c;--rule:#d6d3d1}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Source Serif 4',Georgia,serif;font-weight:600;margin:0}
+a{color:var(--red)}a:hover{color:var(--red-dark)}
+a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding-left:24px;padding-right:24px}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;text-decoration:none;font-weight:600;font-size:15px}
+.btn-dark{background:var(--ink);color:#fff}.btn-dark:hover{background:#333;color:#fff}
+.btn-line{border:1px solid var(--ink);color:var(--ink);font-weight:500}.btn-line:hover{background:var(--ink);color:#fff}
+.btn-red{background:var(--red);color:#fff}.btn-red:hover{background:var(--red-dark);color:#fff}
+.btn-ghost{border:1px solid var(--paper);color:var(--paper);font-weight:500}.btn-ghost:hover{background:var(--paper);color:var(--ink)}
+
+header.top{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:center;padding-top:22px;padding-bottom:22px;border-bottom:2px solid var(--ink)}
+header.top .name{font-weight:600;font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);text-decoration:none}
+header.top nav{display:flex;flex-wrap:wrap;gap:24px;font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+header.top nav a{color:var(--ink);text-decoration:none}header.top nav a:hover{color:var(--red)}
+
+.hero{display:flex;flex-wrap:wrap;gap:40px 56px;align-items:flex-end;padding-top:72px;padding-bottom:64px}
+.hero .lead{flex:999 1 560px;min-width:0}
+.hero .role{color:var(--red);font-size:14px;letter-spacing:.1em;margin-bottom:20px}
+.hero h1{font-size:clamp(40px,6.4vw,68px);line-height:1.05;letter-spacing:-.01em}
+.hero p.intro{margin:28px 0 0;font-size:19px;color:var(--body);max-width:640px}
+.facts{flex:1 1 260px;min-width:0;margin:0;border-top:3px solid var(--red)}
+.facts div{padding:14px 0;border-bottom:1px solid var(--rule)}
+.facts dt{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.facts dd{margin:2px 0 0;font-size:16px}
+.facts .actions{display:flex;flex-wrap:wrap;gap:10px;padding-top:18px;border:0}
+
+.stats{background:var(--ink);color:var(--paper)}
+.stats .wrap{display:flex;flex-wrap:wrap;gap:24px 48px;padding-top:40px;padding-bottom:40px}
+.stats .stat{flex:1 1 220px;min-width:0}
+.stats .num{font-family:'Source Serif 4',Georgia,serif;font-size:44px;font-weight:600;line-height:1.1}
+.stats .lbl{color:#d6d3d1;font-size:15px}
+
+section.work{padding-top:80px;padding-bottom:40px}
+section h2{font-size:clamp(34px,4.4vw,44px)}
+.sub{margin:8px 0 40px;color:var(--muted);font-size:16px}
+.case{display:flex;flex-wrap:wrap;gap:12px 40px;padding:32px 0;border-top:1px solid var(--rule)}
+.case:last-child{border-bottom:1px solid var(--rule)}
+.case .no{flex:0 0 72px;font-family:'Source Serif 4',Georgia,serif;font-size:40px;font-weight:600;line-height:1;color:var(--red)}
+.case .head{flex:1 1 260px;min-width:0}
+.case h3{margin-top:6px;font-size:28px;line-height:1.2}
+.case p.body{flex:999 1 440px;min-width:0;margin:0;color:var(--body)}
+
+section.skills{padding-top:48px;padding-bottom:80px}
+.skill-grid{display:flex;flex-wrap:wrap;gap:28px 48px;margin-top:28px}
+.skill{flex:1 1 300px;min-width:0;border-top:3px solid var(--ink);padding-top:12px}
+.skill.red{border-top-color:var(--red)}
+.skill h3{font-size:20px;margin-bottom:6px}
+.skill p{margin:0;color:var(--body)}
+
+footer.contact{background:var(--ink);color:var(--paper)}
+footer.contact .wrap{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;padding-top:72px;padding-bottom:56px}
+footer.contact h2{flex:999 1 440px;min-width:0;line-height:1.15}
+footer.contact .actions{display:flex;flex-wrap:wrap;gap:12px}
+footer.contact .fine{flex:1 1 100%;margin:24px 0 0;padding-top:20px;border-top:1px solid #333;font-size:14px;color:#a8a29e}
+footer.contact .fine a{color:#e7e5e4}
+@media (max-width:600px){.hero{padding-top:48px}.case .no{flex-basis:100%;font-size:32px}}
+</style>
+</head>
+<body>
+
+<header class="top wrap">
+<a class="name" href="#top">Nika Tchokhonelidze</a>
+<nav aria-label="Sections">
+<a href="#work">Work</a>
+<a href="#skills">Skills</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<main id="top">
+<section class="hero wrap">
+<div class="lead">
+<p class="eyebrow role">Senior QA Automation Engineer</p>
+<h1>Quality across ten years and six domains</h1>
+<p class="intro">Hands-on test automation, manual testing and agentic QA for banking and payments, background screening, ERP and inventory management, virtual desktop infrastructure, enterprise SaaS and mobile apps.</p>
+</div>
+<dl class="facts">
+<div><dt>Based in</dt><dd>Tallinn, Estonia</dd></div>
+<div><dt>Languages</dt><dd>English, Georgian, Russian</dd></div>
+<div><dt>Focus</dt><dd>Test automation, manual testing, agentic QA</dd></div>
+<div class="actions">
+<a class="btn btn-dark" href="#work">See my work</a>
+<a class="btn btn-line" href="cv/Nika_Tchokhonelidze_CV.pdf" download>Download CV</a>
+</div>
+</dl>
+</section>
+
+<section class="stats" aria-label="At a glance">
+<div class="wrap">
+<div class="stat"><div class="num">10+</div><div class="lbl">years in QA</div></div>
+<div class="stat"><div class="num">6</div><div class="lbl">domains tested</div></div>
+<div class="stat"><div class="num">Web · Mobile</div><div class="lbl">plus API and database layers</div></div>
+</div>
+</section>
+
+<section class="work wrap" id="work">
+<h2>Selected work</h2>
+<p class="sub">By domain. Client and employer details stay private.</p>
+
+<article class="case">
+<div class="no" aria-hidden="true">01</div>
+<div class="head"><p class="eyebrow">Background screening</p><h3>AI agents in the QA workflow</h3></div>
+<p class="body">Agent workflows take a Jira ticket to test cases and Playwright tests in CI. An independent reviewer agent checks each generated test against quality rules and a golden set; agents also scope regression from code changes and triage failing runs. Secrets and customer data stay out of agent context.</p>
+</article>
+
+<article class="case">
+<div class="no" aria-hidden="true">02</div>
+<div class="head"><p class="eyebrow">Industrial inventory and ERP</p><h3>QA built from scratch</h3></div>
+<p class="body">As the first QA hire: Jira boards, Zephyr Scale test cycles, an environment strategy, the QA process and bug reporting, and the Playwright framework the team now extends.</p>
+</article>
+
+<article class="case">
+<div class="no" aria-hidden="true">03</div>
+<div class="head"><p class="eyebrow">Mobile, iOS and Android</p><h3>One flow, every layer</h3></div>
+<p class="body">Functional and regression testing of mobile flows together with the APIs and data behind them, so a defect is traced from the screen to the service and the database record.</p>
+</article>
+
+<article class="case">
+<div class="no" aria-hidden="true">04</div>
+<div class="head"><p class="eyebrow">Banking and payments</p><h3>Accuracy where money moves</h3></div>
+<p class="body">Payments, account management and banking workflows tested across UI, services and database, with SQL validation so UI, API and database records always matched.</p>
+</article>
+</section>
+
+<section class="skills wrap" id="skills">
+<h2>Skills and tools</h2>
+<div class="skill-grid">
+<div class="skill red"><h3>Automation</h3><p>Playwright, Cypress, Selenium WebDriver, Page Object Model, TypeScript, Java</p></div>
+<div class="skill red"><h3>Agentic QA</h3><p>AI agent workflows, Playwright MCP, reviewer agents, golden sets, change-based test selection</p></div>
+<div class="skill red"><h3>API and data</h3><p>REST APIs, Postman, SoapUI, SQL on Oracle, MySQL and Sybase</p></div>
+<div class="skill"><h3>CI/CD and tools</h3><p>Jenkins, GitHub Actions, Azure DevOps, Git, Jira, Zephyr, X-Ray</p></div>
+<div class="skill"><h3>Testing</h3><p>Manual and exploratory, functional, regression, integration, mobile, authentication and authorization, PII masking</p></div>
+<div class="skill"><h3>Ways of working</h3><p>SDLC, Agile and Scrum, mentoring QA engineers, close work with developers and product</p></div>
+</div>
+</section>
+</main>
+
+<footer class="contact" id="contact">
+<div class="wrap">
+<h2>Let's talk about quality</h2>
+<div class="actions">
+<a class="btn btn-red" href="mailto:nikachokho@gmail.com">nikachokho@gmail.com</a>
+<a class="btn btn-ghost" href="https://www.linkedin.com/in/nika-tchokhonelidze" rel="noopener">LinkedIn</a>
+<a class="btn btn-ghost" href="cv/Nika_Tchokhonelidze_CV.pdf" download>Download CV</a>
+</div>
+<p class="fine">© 2026 Nika Tchokhonelidze · Tallinn, Estonia</p>
+</div>
+</footer>
+
+</body>
+</html>
