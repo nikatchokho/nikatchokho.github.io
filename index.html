@@ -49,35 +49,30 @@ body{
 }
 a{color:inherit}
 a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset:3px}
-.wrap{max-width:1160px;margin:0 auto;padding:0 32px}
+.wrap{max-width:1440px;margin:0 auto;padding:0 40px}
 @media (max-width:640px){.wrap{padding:0 20px}}
 .label{font-family:var(--gothic);font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft)}
 .kicker{font-family:var(--gothic);font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--ink);display:block}
 
 /* Masthead */
-.strip{display:flex;justify-content:space-between;gap:16px;padding:22px 0 12px;border-bottom:2px solid var(--ink)}
-.strip > *{flex:1}.strip .c{text-align:center}.strip .r{text-align:right}
-@media (max-width:640px){.strip .c{display:none}}
-.masthead{text-align:center;padding:14px 0 16px}
-.masthead h1{font-family:var(--display);font-weight:400;font-size:clamp(42px,8.4vw,92px);line-height:.95;letter-spacing:-.01em;margin:0}
-.masthead .tagline{display:block;margin-top:16px;font-family:var(--gothic);font-weight:600;font-size:clamp(9px,1.5vw,13px);letter-spacing:.42em;text-transform:uppercase;color:var(--ink-soft)}
+.topbar{position:sticky;top:0;z-index:10;background:rgba(244,241,233,.95);backdrop-filter:blur(6px);border-bottom:2px solid var(--ink)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px}
+.topbar nav{display:flex;align-items:center;gap:24px}
+.topbar nav a{font-family:var(--gothic);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;border-bottom:2px solid transparent;padding-bottom:2px}
+.topbar nav a:hover{border-bottom-color:var(--ink)}
+.topbar nav a.btn{padding:0 18px;min-height:40px;border-bottom-color:var(--ink)}
+@media (max-width:760px){.topbar nav .nav-link{display:none}}
+.masthead{text-align:center;padding:22px 0 14px}
+.masthead h1{font-family:var(--display);font-weight:400;font-size:clamp(40px,min(7vw,10vh),92px);line-height:.95;letter-spacing:-.01em;margin:0}
+.masthead .tagline{display:block;margin-top:12px;font-family:var(--gothic);font-weight:600;font-size:clamp(9px,1.5vw,13px);letter-spacing:.42em;text-transform:uppercase;color:var(--ink-soft)}
 .dateline{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 22px;padding:9px 0;border-top:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink)}
 .dateline .dot{color:var(--ink-soft)}
 @media (max-width:640px){.dateline .hide-sm{display:none}}
 @media (max-width:1000px){.dateline .hide-md{display:none}}
 
-/* Sticky nav */
-.navbar{position:sticky;top:0;z-index:10;background:rgba(244,241,233,.94);backdrop-filter:blur(6px);border-bottom:2px solid var(--ink)}
-.navbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:66px;flex-wrap:wrap}
-.navbar .brand{font-family:var(--display);font-size:22px;text-decoration:none;white-space:nowrap}
-.navbar nav{display:flex;align-items:center;gap:26px;flex-wrap:wrap}
-.navbar nav a{font-family:var(--gothic);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;border-bottom:2px solid transparent;padding-bottom:2px}
-.navbar nav a:hover{border-bottom-color:var(--ink)}
 .btn{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 20px;border:2px solid var(--ink);font-family:var(--gothic);font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;white-space:nowrap}
 .btn-ink{background:var(--ink);color:var(--paper)}.btn-ink:hover{background:var(--paper);color:var(--ink)}
 .btn-line{background:transparent;color:var(--ink)}.btn-line:hover{background:var(--ink);color:var(--paper)}
-@media (max-width:720px){.navbar nav .nav-link{display:none}.navbar .wrap{min-height:58px}}
-@media (min-width:721px) and (max-width:1000px){.navbar .brand{display:none}.navbar nav{width:100%;justify-content:space-between}}
 
 /* Section heads */
 .section{padding:84px 0 24px}
@@ -85,16 +80,16 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset
 .sec-head h2{font-family:var(--display);font-weight:400;font-size:clamp(34px,4.2vw,48px);line-height:1.02;letter-spacing:-.015em;margin:6px 0 0}
 
 /* Front page */
-.frontbar{display:flex;justify-content:space-between;gap:16px;padding:30px 0 12px;border-bottom:1px solid var(--rule)}
+.frontbar{display:flex;justify-content:space-between;gap:16px;padding:18px 0 10px;border-bottom:1px solid var(--rule)}
 .frontbar .label{font-weight:700;letter-spacing:.16em}
-.front{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:0 40px;padding:26px 0 40px}
-.front .lead-col{padding-right:40px;border-right:1px solid var(--rule)}
-@media (max-width:900px){.front{grid-template-columns:minmax(0,1fr)}.front .lead-col{padding-right:0;border-right:0}}
-.front h1{font-family:var(--display);font-weight:400;font-size:clamp(42px,6.2vw,82px);line-height:1.02;letter-spacing:-.02em;margin:8px 0 0}
+.front{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:0 56px;padding:20px 0 32px;align-items:center;min-height:calc(100vh - var(--head,300px));min-height:calc(100svh - var(--head,300px))}
+.front .lead-col{padding-right:56px;border-right:1px solid var(--rule)}
+@media (max-width:900px){.front{grid-template-columns:minmax(0,1fr);min-height:0}.front .lead-col{padding-right:0;border-right:0}}
+.front h1{font-family:var(--display);font-weight:400;font-size:clamp(40px,min(5.6vw,9.5vh),108px);line-height:1.02;letter-spacing:-.02em;margin:8px 0 0}
 .front h1 em{font-style:italic;font-family:var(--text);letter-spacing:-.03em}
-.lede{margin:26px 0 0;max-width:32ch;border-left:4px solid var(--ink);padding-left:18px;font-style:italic;font-size:clamp(19px,1.8vw,22px);line-height:1.45;color:var(--ink-soft)}
-.byline{margin:22px 0 0;font-family:var(--gothic);font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft)}
-.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.lede{margin:22px 0 0;max-width:46ch;border-left:4px solid var(--ink);padding-left:18px;font-style:italic;font-size:clamp(18px,min(1.7vw,2.9vh),26px);line-height:1.45;color:var(--ink-soft)}
+.byline{margin:16px 0 0;font-family:var(--gothic);font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
 .side{padding-top:6px}
 @media (max-width:900px){.side{padding-top:44px}}
 .factbox{border:2px solid var(--ink);background:rgba(251,250,245,.55)}
@@ -104,9 +99,9 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset
 .factbox div:last-child{border-bottom:0}
 .factbox dt{font-family:var(--gothic);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);padding-top:3px}
 .factbox dd{margin:0;font-size:16px;line-height:1.45}
-.column{margin-top:26px}
-.column p{margin:0 0 12px;font-size:16px;line-height:1.62;text-align:justify;hyphens:auto;-webkit-hyphens:auto}
-.column p.drop::first-letter{float:left;font-family:var(--display);font-size:64px;line-height:.8;padding:6px 10px 0 0}
+.about-cols{columns:3 260px;column-gap:48px;column-rule:1px solid var(--rule)}
+.about-cols p{margin:0 0 12px;font-size:17px;line-height:1.62;text-align:justify;hyphens:auto;-webkit-hyphens:auto;break-inside:avoid}
+.about-cols p.drop::first-letter{float:left;font-family:var(--display);font-size:68px;line-height:.8;padding:6px 10px 0 0}
 
 /* Work cards */
 .cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
@@ -196,20 +191,9 @@ footer .f-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1
 </head>
 <body>
 
-<header>
+<header class="topbar">
 <div class="wrap">
-<div class="strip label"><span>Tallinn, Estonia</span><span class="c">The Release Edition</span><span class="r">Est. 2016</span></div>
-<div class="masthead">
-<h1>Nika Tchokhonelidze</h1>
-<span class="tagline">Senior QA Automation Engineer · Agentic QA</span>
-</div>
-<div class="dateline label"><span>Web · Mobile · API · Hardware</span><span class="dot hide-sm">•</span><span class="hide-sm">10+ years on the job</span><span class="dot hide-sm">•</span><span>Case studies &amp; notes</span><span class="dot hide-sm hide-md">•</span><span class="hide-sm hide-md">Build: passing</span></div>
-</div>
-</header>
-
-<div class="navbar">
-<div class="wrap">
-<a class="brand" href="#top">Nika Tchokhonelidze</a>
+<span class="label">Tallinn, Estonia</span>
 <nav aria-label="Sections">
 <a class="nav-link" href="#work">Work</a>
 <a class="nav-link" href="#practice">Practice</a>
@@ -219,6 +203,14 @@ footer .f-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1
 <a class="btn btn-ink" href="#contact">Get in touch</a>
 </nav>
 </div>
+</header>
+
+<div class="wrap">
+<div class="masthead">
+<h1>Nika Tchokhonelidze</h1>
+<span class="tagline">Senior QA Automation Engineer · Agentic QA</span>
+</div>
+<div class="dateline label"><span>10+ years of experience</span><span class="dot hide-sm">•</span><span>Six diverse domains</span><span class="dot hide-sm">•</span><span class="hide-sm">From manual testing to agentic QA</span></div>
 </div>
 
 <main id="top">
@@ -245,14 +237,24 @@ footer .f-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1
 <div><dt>Languages</dt><dd>English, Georgian, Russian</dd></div>
 </dl>
 </div>
-<div class="column">
-<p class="drop">I have spent more than ten years testing software in very different domains: banking and payments, background screening, ERP and inventory management with smart hardware, virtual desktop infrastructure, enterprise SaaS, and mobile apps for iOS and Android.</p>
-<p>My work today combines hands-on automation and manual testing with agentic QA: AI agent workflows that turn requirements into reviewed tests running in CI, with a person in the loop wherever it matters.</p>
-<p>I started in manual testing. As a company's first QA hire I have built test infrastructure from scratch, and I mentor QA engineers and work closely with developers and product teams.</p>
 </div>
 </aside>
 </section>
 </div>
+
+<section class="section" id="about">
+<div class="wrap">
+<div class="sec-head">
+<div><span class="kicker">Profile</span><h2>On the Record</h2></div>
+<span class="label">Ten years, in brief</span>
+</div>
+<div class="about-cols">
+<p class="drop">I have spent more than ten years testing software in very different domains: banking and payments, background screening, ERP and inventory management with smart hardware, virtual desktop infrastructure, enterprise SaaS, and mobile apps for iOS and Android.</p>
+<p>My work today combines hands-on automation and manual testing with agentic QA: AI agent workflows that turn requirements into reviewed tests running in CI, with a person in the loop wherever it matters.</p>
+<p>I started in manual testing. As a company's first QA hire I have built test infrastructure from scratch, and I mentor QA engineers and work closely with developers and product teams.</p>
+</div>
+</div>
+</section>
 
 <section class="section" id="work">
 <div class="wrap">
@@ -481,5 +483,8 @@ playwright.config.ts</div>
 </div>
 </footer>
 
+<script>
+(function(){function f(){var e=document.querySelector('.front');if(!e)return;document.documentElement.style.setProperty('--head',Math.round(e.getBoundingClientRect().top+window.scrollY)+'px');}f();addEventListener('load',f);addEventListener('resize',f);})();
+</script>
 </body>
 </html>
