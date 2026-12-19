@@ -4,174 +4,478 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nika Tchokhonelidze · Senior QA Automation Engineer</title>
-<meta name="description" content="Senior QA Automation Engineer in Tallinn with 10+ years across banking and payments, background screening, ERP and inventory management, virtual desktop infrastructure, enterprise SaaS and mobile apps.">
+<meta name="description" content="Senior QA Automation Engineer in Tallinn with 10+ years across banking and payments, background screening, ERP, inventory and smart hardware, virtual desktop infrastructure, enterprise SaaS and mobile apps.">
 <link rel="canonical" href="https://nikatchokho.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://nikatchokho.github.io/">
 <meta property="og:title" content="Nika Tchokhonelidze · Senior QA Automation Engineer">
-<meta property="og:description" content="Test automation, manual testing and agentic QA across six domains. Case studies, skills and CV.">
+<meta property="og:description" content="Test automation, manual testing and agentic QA across six domains. Case studies, test stack and CV.">
 <meta property="og:image" content="https://nikatchokho.github.io/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="627">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f1e9">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="libre-caslon-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-@font-face{font-family:'Inter';font-weight:400;font-display:swap;src:url(fonts/inter-latin-400-normal.woff2) format('woff2')}
-@font-face{font-family:'Inter';font-weight:500;font-display:swap;src:url(fonts/inter-latin-500-normal.woff2) format('woff2')}
-@font-face{font-family:'Inter';font-weight:600;font-display:swap;src:url(fonts/inter-latin-600-normal.woff2) format('woff2')}
-@font-face{font-family:'Source Serif 4';font-weight:600;font-display:swap;src:url(fonts/source-serif-4-latin-600-normal.woff2) format('woff2')}
-:root{--ink:#111111;--red:#c1121f;--red-dark:#9b0e19;--paper:#fafaf9;--muted:#57534e;--body:#44403c;--rule:#d6d3d1}
+@font-face{font-family:'Caslon Display';font-weight:400;font-display:swap;src:url(libre-caslon-display-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Caslon Text';font-weight:400;font-display:swap;src:url(libre-caslon-text-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Caslon Text';font-weight:400;font-style:italic;font-display:swap;src:url(libre-caslon-text-latin-400-italic.woff2) format('woff2')}
+@font-face{font-family:'Caslon Text';font-weight:700;font-display:swap;src:url(libre-caslon-text-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Franklin';font-weight:500;font-display:swap;src:url(libre-franklin-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Franklin';font-weight:600;font-display:swap;src:url(libre-franklin-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Franklin';font-weight:700;font-display:swap;src:url(libre-franklin-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Franklin';font-weight:800;font-display:swap;src:url(libre-franklin-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:'JetBrains Mono';font-weight:400;font-display:swap;src:url(jetbrains-mono-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'JetBrains Mono';font-weight:500;font-display:swap;src:url(jetbrains-mono-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'JetBrains Mono';font-weight:700;font-display:swap;src:url(jetbrains-mono-latin-700-normal.woff2) format('woff2')}
+
+:root{
+  --paper:#f4f1e9; --paper-hi:#fbfaf5; --ink:#16140f; --ink-soft:#45413a; --rule:#cfc9bb; --red:#a6382c;
+  --display:'Caslon Display','Times New Roman',Georgia,serif;
+  --text:'Caslon Text',Georgia,'Times New Roman',serif;
+  --gothic:'Franklin','Helvetica Neue',Arial,sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
+}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:'Source Serif 4',Georgia,serif;font-weight:600;margin:0}
-a{color:var(--red)}a:hover{color:var(--red-dark)}
-a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
-.wrap{max-width:1160px;margin:0 auto;padding-left:24px;padding-right:24px}
-.eyebrow{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0}
-.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;text-decoration:none;font-weight:600;font-size:15px}
-.btn-dark{background:var(--ink);color:#fff}.btn-dark:hover{background:#333;color:#fff}
-.btn-line{border:1px solid var(--ink);color:var(--ink);font-weight:500}.btn-line:hover{background:var(--ink);color:#fff}
-.btn-red{background:var(--red);color:#fff}.btn-red:hover{background:var(--red-dark);color:#fff}
-.btn-ghost{border:1px solid var(--paper);color:var(--paper);font-weight:500}.btn-ghost:hover{background:var(--paper);color:var(--ink)}
+body{
+  margin:0;color:var(--ink);font-family:var(--text);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;
+  background-color:var(--paper);
+  background-image:
+    radial-gradient(ellipse at 30% 0%,rgba(251,250,245,.65),rgba(251,250,245,0) 55%),
+    repeating-linear-gradient(0deg,rgba(22,20,15,.028) 0 1px,transparent 1px 5px);
+}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 32px}
+@media (max-width:640px){.wrap{padding:0 20px}}
+.label{font-family:var(--gothic);font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft)}
+.kicker{font-family:var(--gothic);font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--ink);display:block}
 
-header.top{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:center;padding-top:22px;padding-bottom:22px;border-bottom:2px solid var(--ink)}
-header.top .name{font-weight:600;font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);text-decoration:none}
-header.top nav{display:flex;flex-wrap:wrap;gap:24px;font-size:14px;letter-spacing:.06em;text-transform:uppercase}
-header.top nav a{color:var(--ink);text-decoration:none}header.top nav a:hover{color:var(--red)}
+/* Masthead */
+.strip{display:flex;justify-content:space-between;gap:16px;padding:22px 0 12px;border-bottom:2px solid var(--ink)}
+.strip > *{flex:1}.strip .c{text-align:center}.strip .r{text-align:right}
+@media (max-width:640px){.strip .c{display:none}}
+.masthead{text-align:center;padding:14px 0 16px}
+.masthead h1{font-family:var(--display);font-weight:400;font-size:clamp(42px,8.4vw,92px);line-height:.95;letter-spacing:-.01em;margin:0}
+.masthead .tagline{display:block;margin-top:16px;font-family:var(--gothic);font-weight:600;font-size:clamp(9px,1.5vw,13px);letter-spacing:.42em;text-transform:uppercase;color:var(--ink-soft)}
+.dateline{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 22px;padding:9px 0;border-top:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink)}
+.dateline .dot{color:var(--ink-soft)}
+@media (max-width:640px){.dateline .hide-sm{display:none}}
 
-.hero{display:flex;flex-wrap:wrap;gap:40px 56px;align-items:flex-end;padding-top:72px;padding-bottom:64px}
-.hero .lead{flex:999 1 560px;min-width:0}
-.hero .role{color:var(--red);font-size:14px;letter-spacing:.1em;margin-bottom:20px}
-.hero h1{font-size:clamp(40px,6.4vw,68px);line-height:1.05;letter-spacing:-.01em}
-.hero p.intro{margin:28px 0 0;font-size:19px;color:var(--body);max-width:640px}
-.facts{flex:1 1 260px;min-width:0;margin:0;border-top:3px solid var(--red)}
-.facts div{padding:14px 0;border-bottom:1px solid var(--rule)}
-.facts dt{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.facts dd{margin:2px 0 0;font-size:16px}
-.facts .actions{display:flex;flex-wrap:wrap;gap:10px;padding-top:18px;border:0}
+/* Sticky nav */
+.navbar{position:sticky;top:0;z-index:10;background:rgba(244,241,233,.94);backdrop-filter:blur(6px);border-bottom:2px solid var(--ink)}
+.navbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:66px;flex-wrap:wrap}
+.navbar .brand{font-family:var(--display);font-size:22px;text-decoration:none;white-space:nowrap}
+.navbar nav{display:flex;align-items:center;gap:26px;flex-wrap:wrap}
+.navbar nav a{font-family:var(--gothic);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;border-bottom:2px solid transparent;padding-bottom:2px}
+.navbar nav a:hover{border-bottom-color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 20px;border:2px solid var(--ink);font-family:var(--gothic);font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;white-space:nowrap}
+.btn-ink{background:var(--ink);color:var(--paper)}.btn-ink:hover{background:var(--paper);color:var(--ink)}
+.btn-line{background:transparent;color:var(--ink)}.btn-line:hover{background:var(--ink);color:var(--paper)}
+@media (max-width:720px){.navbar nav .nav-link{display:none}.navbar .wrap{min-height:58px}}
 
-.stats{background:var(--ink);color:var(--paper)}
-.stats .wrap{display:flex;flex-wrap:wrap;gap:24px 48px;padding-top:40px;padding-bottom:40px}
-.stats .stat{flex:1 1 220px;min-width:0}
-.stats .num{font-family:'Source Serif 4',Georgia,serif;font-size:44px;font-weight:600;line-height:1.1}
-.stats .lbl{color:#d6d3d1;font-size:15px}
+/* Section heads */
+.section{padding:84px 0 24px}
+.sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:10px 24px;padding-bottom:16px;border-bottom:4px solid var(--ink);margin-bottom:40px}
+.sec-head h2{font-family:var(--display);font-weight:400;font-size:clamp(34px,4.2vw,48px);line-height:1.02;letter-spacing:-.015em;margin:6px 0 0}
 
-section.work{padding-top:80px;padding-bottom:40px}
-section h2{font-size:clamp(34px,4.4vw,44px)}
-.sub{margin:8px 0 40px;color:var(--muted);font-size:16px}
-.case{display:flex;flex-wrap:wrap;gap:12px 40px;padding:32px 0;border-top:1px solid var(--rule)}
-.case:last-child{border-bottom:1px solid var(--rule)}
-.case .no{flex:0 0 72px;font-family:'Source Serif 4',Georgia,serif;font-size:40px;font-weight:600;line-height:1;color:var(--red)}
-.case .head{flex:1 1 260px;min-width:0}
-.case h3{margin-top:6px;font-size:28px;line-height:1.2}
-.case p.body{flex:999 1 440px;min-width:0;margin:0;color:var(--body)}
+/* Front page */
+.frontbar{display:flex;justify-content:space-between;gap:16px;padding:30px 0 12px;border-bottom:1px solid var(--rule)}
+.frontbar .label{font-weight:700;letter-spacing:.16em}
+.front{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:0 40px;padding:26px 0 40px}
+.front .lead-col{padding-right:40px;border-right:1px solid var(--rule)}
+@media (max-width:900px){.front{grid-template-columns:minmax(0,1fr)}.front .lead-col{padding-right:0;border-right:0}}
+.front h1{font-family:var(--display);font-weight:400;font-size:clamp(42px,6.2vw,82px);line-height:1.02;letter-spacing:-.02em;margin:8px 0 0}
+.front h1 em{font-style:italic;font-family:var(--text);letter-spacing:-.03em}
+.lede{margin:26px 0 0;max-width:32ch;border-left:4px solid var(--ink);padding-left:18px;font-style:italic;font-size:clamp(19px,1.8vw,22px);line-height:1.45;color:var(--ink-soft)}
+.byline{margin:22px 0 0;font-family:var(--gothic);font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.side{padding-top:6px}
+@media (max-width:900px){.side{padding-top:44px}}
+.factbox{border:2px solid var(--ink);background:rgba(251,250,245,.55)}
+.factbox .fb-head{background:var(--ink);color:var(--paper);padding:10px 16px;font-family:var(--gothic);font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.factbox dl{margin:0;padding:4px 16px 6px}
+.factbox div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;padding:11px 0;border-bottom:1px solid var(--rule)}
+.factbox div:last-child{border-bottom:0}
+.factbox dt{font-family:var(--gothic);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);padding-top:3px}
+.factbox dd{margin:0;font-size:16px;line-height:1.45}
+.column{margin-top:26px}
+.column p{margin:0 0 12px;font-size:16px;line-height:1.62;text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+.column p.drop::first-letter{float:left;font-family:var(--display);font-size:64px;line-height:.8;padding:6px 10px 0 0}
 
-section.skills{padding-top:48px;padding-bottom:80px}
-.skill-grid{display:flex;flex-wrap:wrap;gap:28px 48px;margin-top:28px}
-.skill{flex:1 1 300px;min-width:0;border-top:3px solid var(--ink);padding-top:12px}
-.skill.red{border-top-color:var(--red)}
-.skill h3{font-size:20px;margin-bottom:6px}
-.skill p{margin:0;color:var(--body)}
+/* Work cards */
+.cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+@media (max-width:820px){.cases{grid-template-columns:minmax(0,1fr)}}
+.case{position:relative;display:flex;flex-direction:column;border:2px solid var(--ink);background:rgba(251,250,245,.6);padding:28px 28px 22px}
+.stamp{position:absolute;top:16px;right:16px;transform:rotate(7deg);border:2px solid var(--red);color:var(--red);font-family:var(--gothic);font-size:11px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;padding:4px 9px;background:rgba(251,250,245,.85)}
+.case .no{font-family:var(--gothic);font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+.case .domain{margin-top:12px;font-family:var(--gothic);font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+.case h3{font-family:var(--display);font-weight:400;font-size:clamp(28px,3vw,36px);line-height:1.06;letter-spacing:-.01em;margin:8px 0 0}
+.case p{margin:14px 0 0;color:var(--ink-soft);font-size:17px;line-height:1.55;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.tags span{font-family:var(--mono);font-size:11px;font-weight:500;border:1px solid var(--ink);padding:4px 10px;line-height:1.5}
+.case .foot{display:flex;justify-content:space-between;gap:12px;margin-top:20px;padding-top:14px;border-top:1px solid var(--rule);font-family:var(--mono);font-size:12px;color:var(--ink-soft)}
 
-footer.contact{background:var(--ink);color:var(--paper)}
-footer.contact .wrap{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;padding-top:72px;padding-bottom:56px}
-footer.contact h2{flex:999 1 440px;min-width:0;line-height:1.15}
-footer.contact .actions{display:flex;flex-wrap:wrap;gap:12px}
-footer.contact .fine{flex:1 1 100%;margin:24px 0 0;padding-top:20px;border-top:1px solid #333;font-size:14px;color:#a8a29e}
-footer.contact .fine a{color:#e7e5e4}
-@media (max-width:600px){.hero{padding-top:48px}.case .no{flex-basis:100%;font-size:32px}}
+/* Domains ledger */
+.ledger{}
+.ledger .row{display:grid;grid-template-columns:150px minmax(0,1.1fr) minmax(0,1.4fr);gap:8px 32px;padding:26px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+.ledger .idx{font-family:var(--mono);font-size:13px;color:var(--ink-soft)}
+.ledger h3{font-family:var(--display);font-weight:400;font-size:clamp(24px,2.4vw,30px);line-height:1.1;margin:0}
+.ledger .layers{display:block;margin-top:6px;font-family:var(--gothic);font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft)}
+.ledger p{margin:0;font-size:17px;line-height:1.55;color:var(--ink-soft)}
+@media (max-width:760px){.ledger .row{grid-template-columns:minmax(0,1fr)}}
+
+/* Stack table */
+.table-box{overflow-x:auto;border:2px solid var(--ink)}
+table{border-collapse:collapse;width:100%;min-width:640px;background:rgba(251,250,245,.55)}
+thead th{background:var(--ink);color:var(--paper);text-align:left;font-family:var(--gothic);font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:14px 20px}
+thead th+th{border-left:1px solid #3a372f}
+tbody td{padding:16px 20px;border-top:1px solid var(--rule);vertical-align:top}
+tbody td+td{border-left:1px solid var(--rule)}
+td.tool{font-family:var(--display);font-size:22px;line-height:1.2}
+td.area{font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacing:.04em;white-space:nowrap;padding-top:20px}
+td.use{font-size:16px;color:var(--ink-soft)}
+
+
+/* Practice */
+.lead3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:2px solid var(--ink)}
+.lead3 article{padding-top:4px!important}
+.lead3 article{padding:28px 26px 30px}
+.lead3 article+article{border-left:1px solid var(--rule)}
+.lead3 article:first-child{padding-left:0}.lead3 article:last-child{padding-right:0}
+@media (max-width:960px){.lead3{grid-template-columns:minmax(0,1fr);border-bottom:0}.lead3 article{padding:26px 0}.lead3 article+article{border-left:0;border-top:1px solid var(--rule)}}
+.pno{font-family:var(--gothic);font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+.practice h3{font-family:var(--display);font-weight:400;letter-spacing:-.01em;margin:8px 0 0}
+.lead3 h3{font-size:clamp(28px,2.8vw,36px);line-height:1.06}
+.practice p{margin:12px 0 0;font-size:16.5px;line-height:1.58;color:var(--ink-soft)}
+.tree{margin:18px 0 0;padding:14px 16px;border:1px solid var(--ink);background:rgba(251,250,245,.7);font-family:var(--mono);font-size:12px;line-height:1.7;white-space:pre;overflow-x:auto;color:var(--ink)}
+.tree-cap{display:block;margin-top:8px;font-family:var(--gothic);font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft)}
+.mid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:40px}
+.mid3 article{border-top:3px solid var(--ink);padding-top:16px}
+.mid3 h3{font-size:clamp(24px,2.3vw,30px);line-height:1.1}
+@media (max-width:960px){.mid3{grid-template-columns:minmax(0,1fr)}}
+.casefile{margin:14px 0 0;padding:0;list-style:none;border-top:1px solid var(--rule)}
+.casefile li{padding:9px 0;border-bottom:1px solid var(--rule);font-size:15.5px;line-height:1.5;color:var(--ink-soft)}
+.casefile b{font-family:var(--gothic);font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);display:block;margin-bottom:2px}
+.brief2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:40px}
+.brief2 article{border:2px solid var(--ink);padding:20px 22px;background:rgba(251,250,245,.55)}
+.brief2 h3{font-size:24px;line-height:1.1}
+.brief2 p{font-size:16px}
+@media (max-width:760px){.brief2{grid-template-columns:minmax(0,1fr)}}
+
+/* Contact */
+.contact-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px;align-items:start}
+@media (max-width:860px){.contact-grid{grid-template-columns:minmax(0,1fr)}}
+.contact-grid .big{font-family:var(--display);font-size:clamp(30px,3.4vw,42px);line-height:1.12;letter-spacing:-.01em;margin:0}
+.contact-grid .sub{margin:18px 0 0;font-size:18px;color:var(--ink-soft);max-width:46ch}
+.card-list{border:2px solid var(--ink);background:rgba(251,250,245,.55)}
+.card-list a,.card-list .item{display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:12px;align-items:center;padding:16px 18px;border-bottom:1px solid var(--rule);text-decoration:none}
+.card-list > :last-child{border-bottom:0}
+.card-list .k{font-family:var(--gothic);font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft)}
+.card-list .v{font-family:var(--mono);font-size:13px;overflow-wrap:anywhere}
+.card-list .arr{font-family:var(--gothic);font-weight:700;color:var(--red);transition:transform .15s}
+.card-list a:hover .arr{transform:translateX(4px)}
+.card-list a:hover .v{text-decoration:underline}
+
+/* Footer */
+footer{margin-top:96px;border-top:4px solid var(--ink)}
+footer .wrap{padding-top:44px;padding-bottom:40px}
+footer .f-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px;padding-bottom:26px;border-bottom:1px solid var(--rule)}
+footer .f-name{font-family:var(--display);font-size:clamp(36px,5vw,56px);line-height:1;margin:0}
+footer .f-note{margin:12px 0 0;font-style:italic;color:var(--ink-soft);max-width:44ch}
+footer nav{display:flex;gap:22px;flex-wrap:wrap}
+footer nav a{font-family:var(--gothic);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;text-decoration:none}
+footer nav a:hover{text-decoration:underline}
+footer .f-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;padding-top:18px}
 </style>
 </head>
 <body>
 
-<header class="top wrap">
-<a class="name" href="#top">Nika Tchokhonelidze</a>
-<nav aria-label="Sections">
-<a href="#work">Work</a>
-<a href="#skills">Skills</a>
-<a href="#contact">Contact</a>
-</nav>
+<header>
+<div class="wrap">
+<div class="strip label"><span>Tallinn, Estonia</span><span class="c">The Release Edition</span><span class="r">Est. 2016</span></div>
+<div class="masthead">
+<h1>Nika Tchokhonelidze</h1>
+<span class="tagline">Senior QA Automation Engineer · Agentic QA</span>
+</div>
+<div class="dateline label"><span>Web · Mobile · API · Hardware</span><span class="dot hide-sm">•</span><span class="hide-sm">10+ years on the job</span><span class="dot hide-sm">•</span><span>Case studies &amp; notes</span><span class="dot hide-sm">•</span><span class="hide-sm">Build: passing</span></div>
+</div>
 </header>
 
-<main id="top">
-<section class="hero wrap">
-<div class="lead">
-<p class="eyebrow role">Senior QA Automation Engineer</p>
-<h1>Quality across ten years and six domains</h1>
-<p class="intro">Hands-on test automation, manual testing and agentic QA for banking and payments, background screening, ERP and inventory management, virtual desktop infrastructure, enterprise SaaS and mobile apps.</p>
-</div>
-<dl class="facts">
-<div><dt>Based in</dt><dd>Tallinn, Estonia</dd></div>
-<div><dt>Languages</dt><dd>English, Georgian, Russian</dd></div>
-<div><dt>Focus</dt><dd>Test automation, manual testing, agentic QA</dd></div>
-<div class="actions">
-<a class="btn btn-dark" href="#work">See my work</a>
-<a class="btn btn-line" href="cv/Nika_Tchokhonelidze_CV.pdf" download>Download CV</a>
-</div>
-</dl>
-</section>
-
-<section class="stats" aria-label="At a glance">
+<div class="navbar">
 <div class="wrap">
-<div class="stat"><div class="num">10+</div><div class="lbl">years in QA</div></div>
-<div class="stat"><div class="num">6</div><div class="lbl">domains tested</div></div>
-<div class="stat"><div class="num">Web · Mobile</div><div class="lbl">plus API and database layers</div></div>
+<a class="brand" href="#top">Nika Tchokhonelidze</a>
+<nav aria-label="Sections">
+<a class="nav-link" href="#work">Work</a>
+<a class="nav-link" href="#practice">Practice</a>
+<a class="nav-link" href="#domains">Domains</a>
+<a class="nav-link" href="#stack">Stack</a>
+<a class="nav-link" href="#contact">Contact</a>
+<a class="btn btn-ink" href="#contact">Get in touch</a>
+</nav>
+</div>
+</div>
+
+<main id="top">
+<div class="wrap">
+<div class="frontbar"><span class="label">Front page</span><span class="label">Section: Quality engineering</span></div>
+<section class="front" aria-label="Introduction">
+<div class="lead-col">
+<span class="kicker">Today's release: all checks green</span>
+<h1>I make releases boring, <em>in the best way.</em></h1>
+<p class="lede">From manual testing to automation suites, hardware on the test bench and AI agents that write tests, I make sure everything is checked before it ships.</p>
+<p class="byline">By Nika Tchokhonelidze · Reporting from Tallinn</p>
+<div class="actions">
+<a class="btn btn-ink" href="#work">See the work →</a>
+<a class="btn btn-line" href="Nika_Tchokhonelidze_CV.pdf" download>Download CV</a>
+</div>
+</div>
+<aside class="side">
+<div class="factbox">
+<div class="fb-head">At a glance</div>
+<dl>
+<div><dt>Based in</dt><dd>Tallinn, Estonia</dd></div>
+<div><dt>Focus</dt><dd>Test automation, manual testing, agentic QA</dd></div>
+<div><dt>Layers</dt><dd>Web, mobile, API, database and hardware</dd></div>
+<div><dt>Languages</dt><dd>English, Georgian, Russian</dd></div>
+</dl>
+</div>
+<div class="column">
+<p class="drop">I have spent more than ten years testing software in very different domains: banking and payments, background screening, ERP and inventory management with smart hardware, virtual desktop infrastructure, enterprise SaaS, and mobile apps for iOS and Android.</p>
+<p>My work today combines hands-on automation and manual testing with agentic QA: AI agent workflows that turn requirements into reviewed tests running in CI, with a person in the loop wherever it matters.</p>
+<p>I started in manual testing. As a company's first QA hire I have built test infrastructure from scratch, and I mentor QA engineers and work closely with developers and product teams.</p>
+</div>
+</aside>
+</section>
+</div>
+
+<section class="section" id="work">
+<div class="wrap">
+<div class="sec-head">
+<div><span class="kicker">The record</span><h2>Selected Work</h2></div>
+<span class="label">Cases 01 – 06 · By domain, clients unnamed</span>
+</div>
+<div class="cases">
+
+<article class="case">
+<span class="stamp" aria-hidden="true">Passed</span>
+<span class="no">Case 01</span>
+<span class="domain">Domain · Background screening</span>
+<h3>AI agents in the QA workflow</h3>
+<p>I designed agent workflows that take a Jira ticket to test cases and Playwright tests running in CI. An independent reviewer agent checks every generated test against written rules and a golden set before merge. The agents also scope regression from code changes and triage failing runs, and no secrets or real customer data ever reach agent context.</p>
+<div class="tags"><span>Playwright MCP</span><span>TypeScript</span><span>Reviewer agent</span><span>Golden set</span><span>GitHub Actions</span></div>
+<div class="foot"><span>Web · Mobile · API · CI</span><span>Agentic QA</span></div>
+</article>
+
+<article class="case">
+<span class="stamp" aria-hidden="true">Passed</span>
+<span class="no">Case 02</span>
+<span class="domain">Domain · Smart hardware</span>
+<h3>Hardware on the test bench</h3>
+<p>I have tested weight-sensing smart cabinets running on Linux boards, hands on: sensor calibration and pick and return detection, flashing and updating boards over SSH, reading device logs, and MQTT and BLE communication. I also checked device-to-cloud sync, offline mode and recovery, power and network loss, doors and locks, and ran slam tests for endurance.</p>
+<div class="tags"><span>Linux</span><span>SSH</span><span>MQTT</span><span>BLE</span><span>Sensors</span><span>Endurance</span></div>
+<div class="foot"><span>Devices · IoT · Cloud</span><span>Physical testing</span></div>
+</article>
+
+<article class="case">
+<span class="stamp" aria-hidden="true">Passed</span>
+<span class="no">Case 03</span>
+<span class="domain">Domain · Virtual desktop infrastructure</span>
+<h3>Load testing virtual desktops</h3>
+<p>I have run load and continuous tests on virtual desktops across Citrix (StoreFront), VMware Horizon, RDP and Windows Server environments, measuring logins and session experience at scale. I tested applications inside Windows VMs, recorded and ran scripts on Windows machines, and checked the product's web app, reports and Debian-based appliance.</p>
+<div class="tags"><span>Citrix</span><span>VMware Horizon</span><span>RDP</span><span>Windows Server</span><span>Debian</span></div>
+<div class="foot"><span>Desktop · Performance · Web</span><span>Load at scale</span></div>
+</article>
+
+<article class="case">
+<span class="stamp" aria-hidden="true">Passed</span>
+<span class="no">Case 04</span>
+<span class="domain">Domain · Inventory management and ERP</span>
+<h3>QA built from scratch</h3>
+<p>As the first QA hire, I set up Jira boards, Zephyr Scale test cycles and an environment strategy, wrote the QA process, test cases and bug reporting, and built the Playwright framework the team now extends. Manual testing, automation and hardware checks all run under one process.</p>
+<div class="tags"><span>Playwright</span><span>Zephyr Scale</span><span>Jira</span><span>Test strategy</span></div>
+<div class="foot"><span>Web · Process · Devices</span><span>From zero</span></div>
+</article>
+
+<article class="case">
+<span class="stamp" aria-hidden="true">Passed</span>
+<span class="no">Case 05</span>
+<span class="domain">Domain · Banking and payments</span>
+<h3>Accuracy where money moves</h3>
+<p>I tested internet and mobile banking, card payments and transfers, back-office systems, statements and reports, and data migration. SQL checks confirmed that the UI, services and database always agreed on every transaction.</p>
+<div class="tags"><span>SQL</span><span>Oracle</span><span>SoapUI</span><span>Mobile banking</span><span>Regression</span></div>
+<div class="foot"><span>Web · Mobile · Back office · Data</span><span>Data integrity</span></div>
+</article>
+
+<article class="case">
+<span class="stamp" aria-hidden="true">Passed</span>
+<span class="no">Case 06</span>
+<span class="domain">Domain · Enterprise SaaS</span>
+<h3>Many products, one standard</h3>
+<p>For several clients, I tested business tools and admin dashboards, HR and recruiting systems, booking and logistics platforms, and e-commerce checkouts. Manual and Selenium suites covered the UI, with Postman for APIs and SQL for the data behind them.</p>
+<div class="tags"><span>Selenium</span><span>Postman</span><span>SQL</span><span>E-commerce</span><span>HR tools</span></div>
+<div class="foot"><span>Web · API · Data</span><span>Multi-client</span></div>
+</article>
+
+</div>
 </div>
 </section>
 
-<section class="work wrap" id="work">
-<h2>Selected work</h2>
-<p class="sub">By domain. Client and employer details stay private.</p>
+<section class="section practice" id="practice">
+<div class="wrap">
+<div class="sec-head">
+<div><span class="kicker">In practice</span><h2>How I Work</h2></div>
+<span class="label">Eight skills, with the evidence</span>
+</div>
 
-<article class="case">
-<div class="no" aria-hidden="true">01</div>
-<div class="head"><p class="eyebrow">Background screening</p><h3>AI agents in the QA workflow</h3></div>
-<p class="body">Agent workflows take a Jira ticket to test cases and Playwright tests in CI. An independent reviewer agent checks each generated test against quality rules and a golden set; agents also scope regression from code changes and triage failing runs. Secrets and customer data stay out of agent context.</p>
+<div class="lead3">
+<article>
+<span class="pno">No. 1 · Automation framework</span>
+<h3>Frameworks built to last</h3>
+<p>I build Playwright frameworks in TypeScript where UI and API tests live together: page objects and fixtures for reuse, test data created and cleaned through the API or database, tags for smoke and regression, and parallel runs with retries and HTML or Allure reports. I have also built Selenium WebDriver frameworks in Java with the Page Object Model.</p>
+<div class="tree">tests/
+  ui/          smoke and regression specs
+  api/         endpoint and contract tests
+pages/         page objects
+fixtures/      auth, test data, setup
+utils/         API client, database helpers
+playwright.config.ts</div>
+<span class="tree-cap">A typical layout I start from</span>
 </article>
+<article>
+<span class="pno">No. 2 · API automation</span>
+<h3>APIs tested first</h3>
+<p>I automate API tests in Playwright with TypeScript and keep Postman collections running through Newman, with schema and contract checks so a changed response is caught before the UI breaks.</p>
+<p>The same API layer sets up test data, which keeps UI tests short, fast and stable.</p>
+<div class="tags"><span>Playwright request</span><span>Postman</span><span>Newman</span><span>JSON schema</span><span>SoapUI</span></div>
+</article>
+<article>
+<span class="pno">No. 3 · CI/CD integration</span>
+<h3>Tests on autopilot</h3>
+<p>My suites run in Jenkins, GitHub Actions and Azure DevOps, with a full regression every night and reports that reach the team the next morning.</p>
+<p>AI-assisted triage sorts failures into real bugs, flaky tests and environment problems, and the regression scope for a change is picked from the code diff.</p>
+<div class="tags"><span>Jenkins</span><span>GitHub Actions</span><span>Azure DevOps</span><span>Nightly runs</span><span>Triage</span></div>
+</article>
+</div>
 
-<article class="case">
-<div class="no" aria-hidden="true">02</div>
-<div class="head"><p class="eyebrow">Industrial inventory and ERP</p><h3>QA built from scratch</h3></div>
-<p class="body">As the first QA hire: Jira boards, Zephyr Scale test cycles, an environment strategy, the QA process and bug reporting, and the Playwright framework the team now extends.</p>
+<div class="mid3">
+<article>
+<span class="pno">No. 4 · SQL and data</span>
+<h3>Checking the numbers</h3>
+<p>I validate data with SQL in Oracle, MySQL and Sybase, so what the UI shows, what the API returns and what the database stores all agree. That is how billing and money mismatches get caught before customers see them.</p>
 </article>
+<article>
+<span class="pno">No. 5 · Strategy and risk</span>
+<h3>Testing what matters most</h3>
+<p>I start from risk: what hurts the business if it fails, what changed, and what customers use most. That decides the mix of manual, exploratory and automated testing and the regression scope for each release. As a first QA hire, I have written the whole strategy, from environments to bug reporting.</p>
+</article>
+<article>
+<span class="pno">No. 6 · Bug investigations</span>
+<h3>From symptom to root cause</h3>
+<ul class="casefile">
+<li><b>Billing and data mismatches</b>Traced differences between UI, API and database back to their source.</li>
+<li><b>Business logic failures</b>Found rules that broke only with real-world data and edge cases.</li>
+<li><b>Flaky tests</b>Tracked random failures down to timing, test data or environment.</li>
+<li><b>Customer issues</b>Reproduced reported problems, found the cause with developers, and added a test so they could not return.</li>
+</ul>
+</article>
+</div>
 
-<article class="case">
-<div class="no" aria-hidden="true">03</div>
-<div class="head"><p class="eyebrow">Mobile, iOS and Android</p><h3>One flow, every layer</h3></div>
-<p class="body">Functional and regression testing of mobile flows together with the APIs and data behind them, so a defect is traced from the screen to the service and the database record.</p>
+<div class="brief2">
+<article>
+<span class="pno">No. 7 · Performance</span>
+<h3>Load at scale</h3>
+<p>I have run load and continuous tests on virtual desktop environments, measuring logins and session experience with many users, and investigated sessions that failed under load.</p>
 </article>
-
-<article class="case">
-<div class="no" aria-hidden="true">04</div>
-<div class="head"><p class="eyebrow">Banking and payments</p><h3>Accuracy where money moves</h3></div>
-<p class="body">Payments, account management and banking workflows tested across UI, services and database, with SQL validation so UI, API and database records always matched.</p>
+<article>
+<span class="pno">No. 8 · Security basics</span>
+<h3>Safe by default</h3>
+<p>I test authentication and permissions, check OWASP basics, and keep test data masked so no real personal data is used, by people or by AI agents.</p>
 </article>
+</div>
+</div>
 </section>
 
-<section class="skills wrap" id="skills">
-<h2>Skills and tools</h2>
-<div class="skill-grid">
-<div class="skill red"><h3>Automation</h3><p>Playwright, Cypress, Selenium WebDriver, Page Object Model, TypeScript, Java</p></div>
-<div class="skill red"><h3>Agentic QA</h3><p>AI agent workflows, Playwright MCP, reviewer agents, golden sets, change-based test selection</p></div>
-<div class="skill red"><h3>API and data</h3><p>REST APIs, Postman, SoapUI, SQL on Oracle, MySQL and Sybase</p></div>
-<div class="skill"><h3>CI/CD and tools</h3><p>Jenkins, GitHub Actions, Azure DevOps, Git, Jira, Zephyr, X-Ray</p></div>
-<div class="skill"><h3>Testing</h3><p>Manual and exploratory, functional, regression, integration, mobile, authentication and authorization, PII masking</p></div>
-<div class="skill"><h3>Ways of working</h3><p>SDLC, Agile and Scrum, mentoring QA engineers, close work with developers and product</p></div>
+<section class="section" id="domains">
+<div class="wrap">
+<div class="sec-head">
+<div><span class="kicker">Coverage report</span><h2>Six Domains on Record</h2></div>
+<span class="label">Where the testing happened</span>
+</div>
+<div class="ledger">
+<div class="row"><span class="idx">Domain 01</span><div><h3>Banking and payments</h3><span class="layers">Web · Mobile · Back office · Database</span></div><p>I have tested internet and mobile banking, card payments and transfers, back-office systems, statements and reports, with SQL checks that every number matches across UI, services and database.</p></div>
+<div class="row"><span class="idx">Domain 02</span><div><h3>Background screening</h3><span class="layers">Web · Mobile · API · CI</span></div><p>I have tested web and mobile flows, APIs and data, including authentication, permissions and PII masking, and used agentic QA day to day: tests generated from tickets, reviewed by an independent agent and run in CI.</p></div>
+<div class="row"><span class="idx">Domain 03</span><div><h3>Inventory, ERP and smart hardware</h3><span class="layers">Web · Devices · IoT</span></div><p>As the first QA hire, I have built the process, test management and a Playwright framework from zero, and tested weight-sensing smart cabinets on Linux boards, from MQTT and BLE communication to offline sync and endurance.</p></div>
+<div class="row"><span class="idx">Domain 04</span><div><h3>Virtual desktop infrastructure</h3><span class="layers">Citrix · VMware · RDP · Windows</span></div><p>I have run load and continuous tests on virtual desktops, tested applications across Citrix, VMware Horizon, RDP and Windows Server environments, and checked the product's web app, reports and Linux appliance.</p></div>
+<div class="row"><span class="idx">Domain 05</span><div><h3>Enterprise SaaS</h3><span class="layers">Web · API · Data</span></div><p>I have tested business tools, HR and recruiting systems, booking and logistics platforms and e-commerce checkouts for several clients, with manual and automated suites.</p></div>
+<div class="row"><span class="idx">Domain 06</span><div><h3>Mobile apps</h3><span class="layers">iOS · Android · API</span></div><p>I have tested iOS and Android apps, including mobile banking, together with the services and data behind them.</p></div>
+</div>
+</div>
+</section>
+
+<section class="section" id="stack">
+<div class="wrap">
+<div class="sec-head">
+<div><span class="kicker">Toolkit</span><h2>The Test Stack</h2></div>
+<span class="label">Tools in use, as of this edition</span>
+</div>
+<div class="table-box">
+<table>
+<thead><tr><th scope="col">Tool</th><th scope="col">Area</th><th scope="col">Used for</th></tr></thead>
+<tbody>
+<tr><td class="tool">Playwright</td><td class="area">UI · API</td><td class="use">TypeScript suites for web and API, and Playwright MCP for agents</td></tr>
+<tr><td class="tool">AI agents</td><td class="area">Agentic QA</td><td class="use">Claude Code workflows, test generation, reviewer agents and golden sets</td></tr>
+<tr><td class="tool">Cypress</td><td class="area">UI</td><td class="use">Web regression suites</td></tr>
+<tr><td class="tool">Selenium WebDriver</td><td class="area">UI</td><td class="use">Java frameworks with the Page Object Model</td></tr>
+<tr><td class="tool">Postman · SoapUI</td><td class="area">API</td><td class="use">REST and SOAP testing</td></tr>
+<tr><td class="tool">SQL</td><td class="area">Data</td><td class="use">Validation on Oracle, MySQL and Sybase</td></tr>
+<tr><td class="tool">Linux · SSH</td><td class="area">Devices</td><td class="use">Board setup and updates, device logs, on-device debugging</td></tr>
+<tr><td class="tool">MQTT · BLE</td><td class="area">IoT</td><td class="use">Device communication, sync and failure scenarios</td></tr>
+<tr><td class="tool">Citrix · VMware Horizon · RDP</td><td class="area">VDI</td><td class="use">Load, continuous and application testing of virtual desktops</td></tr>
+<tr><td class="tool">Jenkins · GitHub Actions · Azure DevOps</td><td class="area">CI/CD</td><td class="use">Pipelines, scheduled runs and test reports</td></tr>
+<tr><td class="tool">Jira · Zephyr · X-Ray</td><td class="area">Management</td><td class="use">Test cases, cycles and defect tracking</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+
+<section class="section" id="contact">
+<div class="wrap">
+<div class="sec-head">
+<div><span class="kicker">Correspondence</span><h2>Get in Touch</h2></div>
+<span class="label">English · Georgian · Russian</span>
+</div>
+<div class="contact-grid">
+<div>
+<p class="big">Questions about testing, automation or agentic QA are always welcome.</p>
+<p class="sub">Email is the fastest way to reach me. The CV has the full record of roles and tools.</p>
+<div class="actions">
+<a class="btn btn-ink" href="mailto:nikachokho@gmail.com">Email me →</a>
+<a class="btn btn-line" href="Nika_Tchokhonelidze_CV.pdf" download>Download CV</a>
+</div>
+</div>
+<div class="card-list">
+<a href="mailto:nikachokho@gmail.com"><span class="k">Email</span><span class="v">nikachokho@gmail.com</span><span class="arr" aria-hidden="true">→</span></a>
+<a href="https://www.linkedin.com/in/nika-tchokhonelidze" rel="noopener"><span class="k">LinkedIn</span><span class="v">in/nika-tchokhonelidze</span><span class="arr" aria-hidden="true">→</span></a>
+<a href="Nika_Tchokhonelidze_CV.pdf" download><span class="k">CV</span><span class="v">PDF, one page</span><span class="arr" aria-hidden="true">→</span></a>
+<div class="item"><span class="k">Based in</span><span class="v">Tallinn, Estonia</span><span></span></div>
+</div>
+</div>
 </div>
 </section>
 </main>
 
-<footer class="contact" id="contact">
+<footer>
 <div class="wrap">
-<h2>Let's talk about quality</h2>
-<div class="actions">
-<a class="btn btn-red" href="mailto:nikachokho@gmail.com">nikachokho@gmail.com</a>
-<a class="btn btn-ghost" href="https://www.linkedin.com/in/nika-tchokhonelidze" rel="noopener">LinkedIn</a>
-<a class="btn btn-ghost" href="cv/Nika_Tchokhonelidze_CV.pdf" download>Download CV</a>
+<div class="f-top">
+<div><p class="f-name">Nika Tchokhonelidze</p><p class="f-note">My notes from Tallinn on testing, automation and AI agents.</p></div>
+<nav aria-label="Footer"><a href="#work">Work</a><a href="#practice">Practice</a><a href="#domains">Domains</a><a href="#stack">Stack</a><a href="#contact">Contact</a></nav>
 </div>
-<p class="fine">© 2026 Nika Tchokhonelidze · Tallinn, Estonia</p>
+<div class="f-bottom label"><span>© 2026 Nika Tchokhonelidze</span><span>Printed in Tallinn · Build: passing</span></div>
 </div>
 </footer>
 
