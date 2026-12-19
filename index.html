@@ -64,6 +64,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset
 .dateline{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 22px;padding:9px 0;border-top:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink)}
 .dateline .dot{color:var(--ink-soft)}
 @media (max-width:640px){.dateline .hide-sm{display:none}}
+@media (max-width:1000px){.dateline .hide-md{display:none}}
 
 /* Sticky nav */
 .navbar{position:sticky;top:0;z-index:10;background:rgba(244,241,233,.94);backdrop-filter:blur(6px);border-bottom:2px solid var(--ink)}
@@ -76,6 +77,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset
 .btn-ink{background:var(--ink);color:var(--paper)}.btn-ink:hover{background:var(--paper);color:var(--ink)}
 .btn-line{background:transparent;color:var(--ink)}.btn-line:hover{background:var(--ink);color:var(--paper)}
 @media (max-width:720px){.navbar nav .nav-link{display:none}.navbar .wrap{min-height:58px}}
+@media (min-width:721px) and (max-width:1000px){.navbar .brand{display:none}.navbar nav{width:100%;justify-content:space-between}}
 
 /* Section heads */
 .section{padding:84px 0 24px}
@@ -201,7 +203,7 @@ footer .f-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1
 <h1>Nika Tchokhonelidze</h1>
 <span class="tagline">Senior QA Automation Engineer · Agentic QA</span>
 </div>
-<div class="dateline label"><span>Web · Mobile · API · Hardware</span><span class="dot hide-sm">•</span><span class="hide-sm">10+ years on the job</span><span class="dot hide-sm">•</span><span>Case studies &amp; notes</span><span class="dot hide-sm">•</span><span class="hide-sm">Build: passing</span></div>
+<div class="dateline label"><span>Web · Mobile · API · Hardware</span><span class="dot hide-sm">•</span><span class="hide-sm">10+ years on the job</span><span class="dot hide-sm">•</span><span>Case studies &amp; notes</span><span class="dot hide-sm hide-md">•</span><span class="hide-sm hide-md">Build: passing</span></div>
 </div>
 </header>
 
